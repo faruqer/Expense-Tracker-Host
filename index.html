@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="page-bg"></div>
+
+    <header class="topbar">
+        <div class="container nav-inner">
+            <h1 class="brand">Expense Tracker</h1>
+            <a href="assets/Expense-Tracker.apk" class="primary-btn">Download</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-card">
+                <p class="eyebrow">Smart personal finance</p>
+                <h2>Track spending with a clean, modern experience</h2>
+                <p class="hero-text">See your expenses, monitor habits, and stay on budget with a fast mobile workflow.
+                </p>
+                <div class="hero-actions">
+                    <button class="primary-btn" onclick="scrollToVideo()">View Demo</button>
+                    <a href="assets/Expense-Tracker.apk" class="primary-btn">Download App</a>
+                    <a href="#screenshots" class="secondary-link">Browse Screenshots</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="video" class="section">
+            <div class="container card">
+                <h3>Demo Video</h3>
+                <p>Quick walkthrough of the app flow and core expense features.</p>
+                <video id="demoVideo" controls playsinline muted preload="metadata" poster="assets/Screenshot_1.jpg">
+                    <source src="assets/demo.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <div class="card-actions">
+                    <a href="assets/Expense-Tracker.apk" class="primary-btn">Download App</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="screenshots" class="section">
+            <div class="container card">
+                <h3>App Screenshots</h3>
+                <p>Tap any screenshot to view it larger.</p>
+                <div class="gallery">
+                    <figure class="shot-card">
+                        <img src="assets/Screenshot_1.jpg" alt="Expense Tracker screenshot 1" onclick="openModal(this)">
+                        <figcaption>Total expenses, quick access to key features</figcaption>
+                    </figure>
+                    <figure class="shot-card">
+                        <img src="assets/Screenshot_7.jpg" alt="Expense Tracker screenshot 7" onclick="openModal(this)">
+                        <figcaption>Add and Edit expenses</figcaption>
+                    </figure>
+                    <figure class="shot-card">
+                        <img src="assets/Screenshot_2.jpg" alt="Expense Tracker screenshot 2" onclick="openModal(this)">
+                        <figcaption>Provides a calendar-based view of expenses</figcaption>
+                    </figure>
+                    <figure class="shot-card">
+                        <img src="assets/Screenshot_4.jpg" alt="Expense Tracker screenshot 4" onclick="openModal(this)">
+                        <figcaption>Transaction details with editable fields</figcaption>
+                    </figure>
+                    <figure class="shot-card">
+                        <img src="assets/Screenshot_5.jpg" alt="Expense Tracker screenshot 5" onclick="openModal(this)">
+                        <figcaption>Detailed spending breakdown screen</figcaption>
+                    </figure>
+                    <figure class="shot-card">
+                        <img src="assets/Screenshot_6.jpg" alt="Expense Tracker screenshot 6" onclick="openModal(this)">
+                        <figcaption>Overal Transaction summary</figcaption>
+                    </figure>
+                </div>
+                <div class="card-actions">
+                    <a href="assets/Expense-Tracker.apk" class="primary-btn">Download App</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container card">
+                <h3>Key Features</h3>
+                <ul class="feature-list">
+                    <li>Quick expense entry and organized categories</li>
+                    <li>Clear dashboards for spending insights</li>
+                    <li>Monthly trends to improve budgeting decisions</li>
+                    <li>Mobile-first design with smooth interactions</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <div id="modal" aria-hidden="true" onclick="closeModal(event)">
+        <button id="closeBtn" aria-label="Close image preview">×</button>
+        <img id="modalImg" alt="Expanded app screenshot">
+    </div>
+
+    <footer>
+        <div class="footer-inner">
+            <a href="assets/Expense-Tracker.apk" class="primary-btn">Download App</a>
+            <p>© 2026 Expense Tracker. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
